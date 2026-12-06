@@ -2,14 +2,14 @@
 
 AI Infrastructure Curriculum · Level 35 · [learning](https://github.com/ai-infra-curriculum/ai-infra-sre-learning) · [solutions](https://github.com/ai-infra-curriculum/ai-infra-sre-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
-**Overall: 96%**
+**Overall: 100%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 14/14 modules complete |
-| Solutions | `█████████░` 93% | 75/81 exercises solved |
+| Solutions | `██████████` 100% | 81/81 exercises solved |
 
 ## Modules
 
@@ -23,7 +23,7 @@ _Generated 2026-11-29 by `aicg org completeness`._
 | `mod-106-capacity-planning-for-ai-workloads` | ✅ Complete | 26,916 | 7 | 6 | — | 6/6 |
 | `mod-107-vendor-and-model-provider-risk` | ✅ Complete | 24,273 | 7 | 6 | — | 6/6 |
 | `mod-108-incident-response-for-ai-systems` | ✅ Complete | 27,629 | 7 | 6 | — | 6/6 |
-| `mod-109-chaos-engineering-for-ai` | ✅ Complete | 24,332 | 6 | 6 | — | 0/6 |
+| `mod-109-chaos-engineering-for-ai` | ✅ Complete | 24,332 | 6 | 6 | — | 6/6 |
 | `mod-110-security-safety-and-compliance-reliability-crossover` | ✅ Complete | 28,127 | 6 | 5 | — | 5/5 |
 | `mod-111-release-engineering-and-progressive-delivery` | ✅ Complete | 27,176 | 8 | 6 | — | 6/6 |
 | `mod-112-data-and-config-pipelines-as-reliability-surface` | ✅ Complete | 25,801 | 6 | 5 | — | 5/5 |
