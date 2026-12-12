@@ -189,7 +189,7 @@ Go equivalent: `uber-go/zap` production config (zap.NewProductionEncoderConfig +
 - OWASP Machine Learning Security Top 10: https://owasp.org/www-project-machine-learning-security-top-10/
 - Microsoft Presidio (PII detection toolkit): https://microsoft.github.io/presidio/
 - NIST AI Risk Management Framework: https://www.nist.gov/itl/ai-risk-management-framework
-- NIST SP 800-92 — Guide to Computer Security Log Management: https://csrc.nist.gov/publications/detail/sp/800-92/final
+- NIST SP 800-92 — Guide to Computer Security Log Management: https://csrc.nist.gov/pubs/sp/800/92/final
 - Python structlog documentation: https://www.structlog.org/
 - Fluent Bit documentation (backpressure, redaction filters): https://docs.fluentbit.io/
 - Vector documentation (transform / parse / redact): https://vector.dev/docs/
